@@ -11,7 +11,7 @@ st.set_page_config(page_title="Supermarket Sales Dashboard", layout="wide")
 base = Path(__file__).resolve().parent
 
 possible_files = [
-    base / "data" / "Supermarket Analysis.csv",
+   base / "data" / "SuperMarket Analysis.csv",
     base / "Supermarket Analysis.csv",
     base.parent / "data" / "Supermarket Analysis.csv"
 ]
